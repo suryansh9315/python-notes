@@ -1,0 +1,8 @@
+Hello.
+How are you.
+I am good.
+Surya is my name.
+Append operation taking place
+This is my first line
+Second line
+Third line

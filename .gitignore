@@ -1,0 +1,46 @@
+# OS files
+.DS_Store
+
+# Python bytecode and caches
+__pycache__/
+*.py[cod]
+*.so
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Environment and local config
+.env
+.env.*
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Tooling caches
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.tox/
+.coverage
+htmlcov/
+
+# Editor/IDE
+.vscode/
+.idea/
+
+# Logs
+*.log
+
+# ML experiment artifacts
+wandb/
+dl/GenAI/wandb/
+dl/GenAI/vector_db/
+
+# Model/artifact binaries
+*.keras
+*.h5
+*.pkl
+
+dl/Datasets/
